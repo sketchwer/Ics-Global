@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Genius Course style: black header, teal/light blue accent */
+  --teal: #00bcd4;
+  --teal-dark: #0097a7;
+  --black: #0a0a0a;
+  --header-bg: #0a0a0a;
+  --dark-blue: #0d2137;
+  --dark-blue-bg: #0a1929;
+  --text: #333;
+  --text-light: #666;
+  --light-bg: #f8f9fa;
+  --white: #fff;
+  --border: #e8e8e8;
+  --star: #ffc107;
+  --trending: #ff9800;
+  font-family: 'Open Sans', 'Poppins', system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--white);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title .subtitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.section-title .subtitle .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.section-title h2 {
+  font-size: 36px;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.section-title.left {
+  text-align: left;
+}
+
+.section-title.left .subtitle {
+  justify-content: flex-start;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 0;
+}
+
+.btn-primary {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--teal-dark);
+  color: var(--white);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--teal);
+  color: var(--teal);
+}
+
+.btn-outline:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.btn-teal {
+  background: var(--teal);
+  color: var(--white);
+  border: none;
+}
+.btn-teal:hover {
+  background: var(--teal-dark);
+  color: var(--white);
+}
